@@ -18,6 +18,13 @@ What this example includes:
 
 ## 🛠️ Quick start
 
+### Clone the repository
+
+```bash
+git clone https://github.com/scalekit-inc/scalekit-fastapi-auth-example.git
+cd scalekit-fastapi-auth-example
+```
+
 ### Configure Scalekit
 
 Pick one method below.
@@ -28,7 +35,7 @@ Create or update `.env` in the project root:
 
 ```env
 # Replace placeholders with your values
-SCALEKIT_ENV_URL=https://your-env.scalekit.io
+SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.io
 SCALEKIT_CLIENT_ID=YOUR_CLIENT_ID
 SCALEKIT_CLIENT_SECRET=YOUR_CLIENT_SECRET
 SCALEKIT_REDIRECT_URI=http://localhost:8000/auth/callback
@@ -41,7 +48,7 @@ SECRET_KEY=your-secret-key-change-me-in-production
 _Method B_ — environment variables:
 
 ```bash
-export SCALEKIT_ENV_URL=https://your-env.scalekit.io
+export SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.io
 export SCALEKIT_CLIENT_ID=YOUR_CLIENT_ID
 export SCALEKIT_CLIENT_SECRET=YOUR_CLIENT_SECRET
 export SCALEKIT_REDIRECT_URI=http://localhost:8000/auth/callback

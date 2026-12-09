@@ -40,9 +40,8 @@ class ScalekitClient:
         # Validate required settings before initializing SDK
         if not self.domain:
             raise ValueError(
-                "SCALEKIT_ENV_URL or SCALEKIT_ENVIRONMENT_URL is not set. Please set it in your .env file or environment variables.\n"
-                "Example: SCALEKIT_ENV_URL=https://your-env.scalekit.io\n"
-                "Or: SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.io\n"
+                "SCALEKIT_ENVIRONMENT_URL is not set. Please set it in your .env file or environment variables.\n"
+                "Example: SCALEKIT_ENVIRONMENT_URL=https://your-env.scalekit.io\n"
                 "See .env.example for a template."
             )
         if not self.client_id:
